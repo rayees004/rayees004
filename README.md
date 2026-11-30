@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:7c3aed&height=230&section=header&text=Mohammed%20Rayees%20C&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Python%20%26%20Django%20Developer%20%7C%20Trainer&descSize=20&descAlignY=58" width="100%" alt="Mohammed Rayees C banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Mohammed+Rayees+C+%F0%9F%91%8B;Python+%26+Django+Developer;Python+Trainer+%7C+Tech+Enthusiast;Building+Ideas+%E2%80%A2+Teaching+Skills+%E2%80%A2+Learning" alt="Typing SVG" />
