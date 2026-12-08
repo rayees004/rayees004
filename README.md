@@ -96,18 +96,14 @@
 
 <div align="center">
 
-<a href="https://github.com/rayees004">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rayees004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Rayees's GitHub statistics" />
-</a>
-<a href="https://github.com/rayees004">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayees004&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</a>
+
+
 
 <a href="https://git.io/streak-stats">
   <img src="https://streak-stats.demolab.com?user=rayees004&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rayees004&theme=tokyo-night&hide_border=true" width="96%" alt="GitHub contribution activity graph" />
+
 
 </div>
 
