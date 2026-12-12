@@ -1,17 +1,22 @@
 <div align="center">
 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Mohammed+Rayees+C+%F0%9F%91%8B;Full+Stack+Developer+%7C+Python+%26+Django+%7C+React.js;Data+Analyst+%7C+Building+Ideas+into+Real-World+Apps" alt="Typing SVG" />
+  </a>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Mohammed+Rayees+C+%F0%9F%91%8B;Python+%26+Django+Developer;Python+Trainer+%7C+Tech+Enthusiast;Building+Ideas+%E2%80%A2+Teaching+Skills+%E2%80%A2+Learning" alt="Typing SVG" />
-</a>
+  <p align="center">
+    <a href="https://rayees004.github.io/">
+      <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+    </a>
+    <a href="https://linkedin.com/in/mohammedrayees004">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/rayees004">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
 
-<p>
-  <a href="https://rayees004.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/mohammedrayees004"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/rayees004"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=rayees004&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=rayees004&color=38BDF8&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 </div>
 
@@ -19,134 +24,70 @@
 
 ## 👨‍💻 About Me
 
-- 👋 I'm Mohammed Rayees C, a Python and Django developer and trainer.
-- 💡 I enjoy building practical applications and helping students learn programming.
-- 🌱 I keep exploring backend development, frontend technologies, data science, and AI.
-- 📍 Based in Malappuram, Kerala, India.
-- 🌐 Portfolio: [rayees004.github.io](https://rayees004.github.io/)
+I'm **Mohammed Rayees C**, a passionate **Full Stack Developer** and **Data Analyst** from **Malappuram, Kerala, India** 🇮🇳. I love turning ideas into scalable, real-world web applications and exploring AI-powered solutions.
 
-## 🧰 Tech Stack & Tools
+- 🔭 Currently building full-stack web apps with **Django**, **Django REST Framework**, and **React.js**
+- 🌱 Exploring **AI integrations**, **Data Analytics**, and modern **Cloud & DevOps** workflows
+- 💡 Passionate about clean architecture, intuitive UI/UX, and teaching/sharing tech skills
+- 🌐 Check out my work at **[rayees004.github.io](https://rayees004.github.io/)**
 
-<details open>
-<summary><b>💻 Programming Languages</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS" />
-</details>
+---
 
-<details open>
-<summary><b>🧱 Frameworks & Libraries</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=django,react,bootstrap,tailwind" alt="Django, React, Bootstrap and Tailwind CSS" />
-</details>
+## 🛠️ Tech Stack
 
-<details open>
-<summary><b>🗄️ Databases & Tools</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,docker,vscode,postman" alt="MySQL, PostgreSQL, Git, GitHub, Docker, VS Code and Postman" />
-</details>
+**Languages & Web**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & Libraries**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DjangoREST](https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Databases & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🧳 Kerala Trip Assist AI</h3>
-      <p>An AI-powered chatbot concept for Kerala travel assistance.</p>
-      <a href="https://github.com/rayees004/Kerala-Trip-assist-AI">View repository →</a>
-    </td>
-    <td width="50%">
-      <h3>📈 Stock Prediction Portal</h3>
-      <p>A stock prediction project exploring market data and visualization.</p>
-      <a href="https://github.com/rayees004/Stock-Prediction-Portal">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🤖 AI Employee for Customer Service</h3>
-      <p>A project exploring AI-assisted customer service workflows.</p>
-      <a href="https://github.com/rayees004/Ai_Employee_for-customer-service-">View repository →</a>
-    </td>
-    <td width="50%">
-      <h3>📝 MCQ Bunker</h3>
-      <p>A quiz and multiple-choice question project.</p>
-      <a href="https://github.com/rayees004/MCQ-Bunker">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🛠️ AKC Software</h3>
-      <p>A web development project.</p>
-      <a href="https://github.com/rayees004/AKCSoftware">View repository →</a>
-    </td>
-    <td width="50%">
-      <h3>🚗 Get-Me-Help</h3>
-      <p>A vehicle assistance project built to help users request support.</p>
-      <a href="https://github.com/rayees004/Get-Me-Help-Project">View repository →</a>
-    </td>
-  </tr>
-</table>
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+| **Kerala Trip Assist AI** | AI-powered travel assistant tailored for exploring Kerala | [View Repo](https://github.com/rayees004/Kerala-Trip-assist-AI) |
+| **Stock Prediction Portal** | Web portal for stock market analysis and price prediction | [View Repo](https://github.com/rayees004/Stock-Prediction-Portal) |
+| **AI Customer Service Employee** | Intelligent AI assistant for automated customer support | [View Repo](https://github.com/rayees004/Ai_Employee_for-customer-service-) |
+| **MCQ Bunker** | Interactive multiple-choice quiz and learning platform | [View Repo](https://github.com/rayees004/MCQ-Bunker) |
+| **AKC Software** | Custom software & business solution web application | [View Repo](https://github.com/rayees004/AKCSoftware) |
+| **Get Me Help** | Service & assistance platform connecting users | [View Repo](https://github.com/rayees004/Get-Me-Help-Project) |
 
-<p align="center">
-  <a href="https://github.com/rayees004?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
-  </a>
-</p>
+---
 
-## 📊 GitHub Overview
+## 📊 GitHub Stats
 
 <div align="center">
 
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rayees004&show_icons=true&theme=tokyonight&hide_border=true" alt="Rayees GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayees004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
+  <br />
 
-
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=rayees004&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</a>
-
-
+  <img src="https://streak-stats.demolab.com?user=rayees004&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
-## 📚 Currently Learning
-
-<details>
-<summary><b>Advanced Django and Django REST Framework</b></summary>
-<br>Going deeper into backend design and building APIs.
-</details>
-
-<details>
-<summary><b>Data Science with Python</b></summary>
-<br>NumPy, Pandas, and visualization.
-</details>
-
-<details>
-<summary><b>Generative AI and Retrieval-Augmented Generation (RAG)</b></summary>
-<br>Building AI-powered projects with retrieval.
-</details>
-
-<details>
-<summary><b>Deployment, hosting, and production workflows</b></summary>
-<br>Taking projects from local development to live production.
-</details>
-
-## 🤝 Let's Connect
+---
 
 <div align="center">
-
-<a href="https://linkedin.com/in/mohammedrayees004">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Rayees-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/rayees004">
-  <img src="https://img.shields.io/badge/GitHub-rayees004-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://rayees004.github.io/">
-  <img src="https://img.shields.io/badge/Website-Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
-</a>
-
-<br><br>
-
-<i>"Build. Learn. Share. Repeat."</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:7c3aed&height=120&section=footer&animation=twinkling" width="100%" alt="" />
-
+  <sub>Thanks for visiting! Feel free to connect or star a repository ⭐</sub>
 </div>
